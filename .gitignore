@@ -25,3 +25,13 @@ dist-ssr
 
 # Reference files
 *.txt
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build and cache
+.eslintcache
+*.tsbuildinfo
+coverage/
