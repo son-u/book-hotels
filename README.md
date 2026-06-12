@@ -1,6 +1,6 @@
 # Book Hotels
 
-A React + TypeScript application for booking hotels.
+This repository is for testing a Hotel Booking Module, built with React + TypeScript.
 
 ## Getting Started
 
