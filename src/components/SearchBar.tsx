@@ -102,8 +102,8 @@ export default function SearchBar({ search, onChange }: SearchBarProps) {
             className="flex-[1.5] overflow-visible"
           >
             <OccupancyPicker
-              occupancy={search.occupancy}
-              onChange={(occ) => onChange({ ...search, occupancy: occ })}
+              value={search.guests}
+              onChange={(guests) => onChange({ ...search, guests })}
             />
           </FieldCell>
 
