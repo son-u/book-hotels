@@ -1,5 +1,17 @@
 // ─── Occupancy ────────────────────────────────────────────────────────────────
 
+export interface GuestRequirement {
+  adults: number;
+  children: { age: number; needsBed?: boolean }[];
+}
+
+export interface RoomAssignment {
+  roomType: RoomType;
+  adults: number;
+  children: { age: number; needsBed: boolean }[];
+  planIdx?: number;
+}
+
 /**
  * Per-room occupancy input.
  * childrenNeedBed is parallel to childrenAges:
@@ -68,7 +80,7 @@ export interface Hotel {
 export interface SearchState {
   checkin: string;           // YYYY-MM-DD
   checkout: string;          // YYYY-MM-DD
-  occupancy: RoomOccupancy[];
+  guests: GuestRequirement;
 }
 
 export interface SelectedRoom {

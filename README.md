@@ -24,3 +24,6 @@ Make sure you have Node.js installed.
 - TypeScript
 - Vite
 - Tailwind CSS
+
+
+so this is just an experimental commit note not to push it 
